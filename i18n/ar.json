@@ -1,0 +1,13 @@
+{
+  "--install --add-users` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site, its mail sent to the project's mail catcher (port 8026).": ".ddev.site، ويُرسَل بريده إلى ملتقط البريد في المشروع (المنفذ 8026).",
+  "\"` runs the server's binary in the web container,": "\"` يشغّل البرنامج التنفيذي للخادم داخل حاوية الويب،",
+  "` says what the site is; `--listmonk=\"": "` يعرض ما هو الموقع؛ و`--listmonk=\"",
+  "` sets up webship-js with the newsletter step pack (and the email pack it brings); `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات النشرات البريدية (وحزمة البريد التي تجلبها معها)؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-listmonk-project.sh": "`bash cmd-listmonk-project.sh",
+  "`bash cmd-tools-listmonk-cli.sh": "`bash cmd-tools-listmonk-cli.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "served as a daemon of a DDEV project of type generic with PostgreSQL 16 (the web container capped at 1 GB) at https://": "مقدَّمًا كخدمة خلفية في مشروع DDEV من النوع generic مع PostgreSQL 16 (حاوية الويب محدودة بـ 1 غيغابايت) على https://",
+  "listmonk": "listmonk",
+  "A builder for sites of the open-source newsletter manager listmonk (its release, PostgreSQL, the mail catcher, accounts by role), and the tools of its container": "منشئ لمواقع مدير النشرات البريدية مفتوح المصدر listmonk (إصداره وPostgreSQL وملتقط البريد والحسابات حسب الدور)، وأدوات حاويته"
+}
