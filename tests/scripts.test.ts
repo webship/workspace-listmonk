@@ -148,6 +148,7 @@ test('the testing hook adds the packs, the tags, the users registry, the mail ca
   assert.match(cucumber, /administrator: \{ username: 'administrator', .*isAdmin: true \},/);
   assert.match(cucumber, /mail: \{ url: process\.env\.MAIL_URL \|\| 'https:\/\/site1\.ddev\.site:8026'/, 'the mail catcher');
   assert.match(cucumber, /process\.env\.LAUNCH_URL \|\| 'https:\/\/site1\.ddev\.site'/, 'the address of the site');
+  assert.match(cucumber, /javascript: \{ mode: 'warn', levels: \['error'\], ignore: '403 /, 'the console line to ignore, in a javascript block of its own');
   const feature = fs.readFileSync(path.join(p.dir, 'tests', 'features', 'site.feature'), 'utf8');
   assert.match(feature, /Given I am a logged in user with the "editor" user/, 'a first feature');
   const again = bash(`testing_configure_listmonk "${p.dir}"`, env);

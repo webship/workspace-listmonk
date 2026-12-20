@@ -443,7 +443,11 @@ if 'api/events' not in src:
     js = re.search(r"^([ \t]*)javascript:[ \t]*\{", src, re.M)
     if js:
         src = src[:js.end()] + " ignore: '%s'," % ignore + src[js.end():]
-        print('  %s: the console line to ignore (the error events an editor may not read)' % os.path.basename(cucumber_file))
+    else:
+        world = re.search(r"^([ \t]*)worldParameters:[ \t]*\{[ \t]*$", src, re.M)
+        pad = world.group(1) + '  '
+        src = src[:world.end()] + '\n' + pad + "javascript: { mode: 'warn', levels: ['error'], ignore: '%s' }," % ignore + src[world.end():]
+    print('  %s: the console line to ignore (the error events an editor may not read)' % os.path.basename(cucumber_file))
 
 placeholder = "process.env.LAUNCH_URL || 'http://localhost:8080'"
 if placeholder in src:
